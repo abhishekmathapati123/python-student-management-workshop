@@ -1,13 +1,16 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B8BBE,50:306998,100:FFD43B&height=200&section=header&text=Python%20Workshop&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Student%20Management%20System%20%E2%80%A2%20Functions%2C%20OOP%2C%20APIs%20%26%20Testing&descAlignY=60&descSize=18" width="100%" alt="Python Workshop Banner" />
+<img src="./assets/banner.svg" width="100%" alt="Python Workshop Banner" />
 
 <!-- Badges -->
 <p>
   <img src="https://img.shields.io/badge/Python-3.13%2B-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python 3.13+" />
   <img src="https://img.shields.io/badge/Requests-HTTP%20API-FF6F00?style=for-the-badge&logo=python&logoColor=white" alt="Requests" />
   <img src="https://img.shields.io/badge/Unittest-Testing-2EA44F?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Unittest" />
+  <a href="https://github.com/abhishekmathapati123/python-student-management-workshop/actions/workflows/tests.yml">
+    <img src="https://github.com/abhishekmathapati123/python-student-management-workshop/actions/workflows/tests.yml/badge.svg" alt="Python Unit Tests" />
+  </a>
   <img src="https://img.shields.io/badge/Codespaces-Ready-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Codespaces Ready" />
 </p>
 
@@ -33,9 +36,15 @@ This repository contains exercises and a progressive **Student Management System
 ## 📂 Project Structure
 
 ```text
-python-workshop-student/
+python-student-management-workshop/
 ├── .devcontainer/
 │   └── devcontainer.json          # GitHub Codespaces (Python 3.13 + requests)
+├── .github/
+│   └── workflows/
+│       └── tests.yml              # GitHub Actions CI for automated unit tests
+├── assets/
+│   ├── banner.svg                 # Custom SVG header banner
+│   └── footer.svg                 # Custom SVG footer banner
 ├── day1/
 │   ├── application/               # Complete CLI Student Management System
 │   │   ├── main.py                # Interactive menu & app entry point
@@ -54,15 +63,16 @@ python-workshop-student/
 ├── day2/
 │   ├── api/
 │   │   └── basic_api_request.py   # Intro GET request using requests
-│   ├── application/               # Day 2 app (API-integrated exercises)
+│   ├── application/               # Enhanced Student Management System
 │   │   ├── __init__.py
-│   │   ├── main.py                # CLI menu with TODO exercises
-│   │   ├── student.py             # Student class
-│   │   ├── student_api.py         # External API helper (TODOs)
+│   │   ├── main.py                # Full CRUD + validation + Class Statistics
+│   │   ├── student.py             # Student class & grade calculation
+│   │   ├── student_api.py         # External REST API integration (requests)
 │   │   ├── student_manager.py     # StudentManager class
 │   │   └── storage.py             # JSON storage helpers
 │   └── testing/
-│       └── test_student.py        # Unit tests using unittest
+│       └── test_student.py        # Full unittest suite (OOP, JSON, mocked API)
+├── requirements.txt               # Project dependencies
 ├── .gitignore
 └── README.md
 ```
@@ -149,10 +159,10 @@ python --version
 
 ### 2️⃣ Install Dependencies
 
-The Day 2 API scripts use the `requests` library:
+Install the required packages from `requirements.txt`:
 
 ```bash
-pip install requests
+pip install -r requirements.txt
 ```
 
 ### 3️⃣ Run the Day 1 Student Management System
@@ -195,17 +205,36 @@ python student_modules.py
 # Basic API request example (requires internet + requests)
 python day2/api/basic_api_request.py
 
-# Day 2 Student Management System (exercise skeleton with TODOs)
+# Day 2 Student Management System (with API lookup, input validation & Class Statistics)
 cd day2/application
 python main.py
 ```
 
 ### 6️⃣ Run Unit Tests
 
-Run `unittest` from the parent directory or adjust `PYTHONPATH` as needed for your package layout:
+Run the full `unittest` suite from the repository root:
 
 ```bash
-python -m unittest discover -s day2/testing
+python -m unittest discover -s day2/testing -v
+```
+
+### 📸 Sample Output
+
+```text
+===== Student Management System =====
+1. Add Student
+2. View Students
+3. Find Student
+4. Update Student
+5. Delete Student
+6. Class Statistics
+7. Exit
+Enter your choice: 6
+
+--- Class Statistics ---
+Total Students : 3
+Class Average  : 84.33%
+Top Performer  : Anil (91.67%)
 ```
 
 ---
@@ -234,6 +263,5 @@ Prefer zero local setup? Open this repository directly in **GitHub Codespaces**!
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD43B,50:306998,100:4B8BBE&height=100&section=footer" width="100%" alt="Footer Wave" />
-  <p>Made with ❤️ while learning Python</p>
+  <img src="./assets/footer.svg" width="100%" alt="Python Workshop Footer" />
 </div>

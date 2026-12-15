@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" height="260" role="img" aria-label="Python Workshop Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="50%" stop-color="#306998" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD43B" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Decorative subtle circles -->
+  <circle cx="110" cy="55" r="95" fill="#FFFFFF" fill-opacity="0.06" />
+  <circle cx="1090" cy="210" r="120" fill="#FFFFFF" fill-opacity="0.08" />
+  <circle cx="980" cy="45" r="55" fill="#FFD43B" fill-opacity="0.12" />
+
+  <!-- Top accent bar -->
+  <rect x="340" y="54" width="520" height="4" rx="2" fill="url(#accentGrad)" />
+
+  <!-- Title -->
+  <text x="600" y="132" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="60" font-weight="800" fill="#FFFFFF" letter-spacing="1">
+    🐍 Python Workshop
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="178" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="500" fill="#F8FAFC" fill-opacity="0.95">
+    Student Management System • Functions, OOP, REST APIs &amp; Unit Testing
+  </text>
+
+  <!-- Bottom accent bar -->
+  <rect x="440" y="204" width="320" height="4" rx="2" fill="url(#accentGrad)" />
+</svg>
